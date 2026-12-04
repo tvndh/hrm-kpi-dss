@@ -67,3 +67,6 @@ pip-log.txt
 Thumbs.db
 Desktop.ini
 .DS_Store
+
+# Flutter Android Gradle build reports
+mobile_flutter/android/build/

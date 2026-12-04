@@ -28,6 +28,11 @@
 @REM ----------------------------------------------------------------------------
 
 @IF "%__MVNW_ARG0_NAME__%"=="" (SET __MVNW_ARG0_NAME__=%~nx0)
+@IF EXIST "E:\jdk_21\bin\java.exe" (
+  SET "JAVA_HOME=E:\jdk_21"
+) ELSE IF NOT EXIST "%JAVA_HOME%\bin\java.exe" (
+  IF EXIST "E:\jdk_17\bin\java.exe" SET "JAVA_HOME=E:\jdk_17"
+)
 @SET __MVNW_CMD__=
 @SET __MVNW_ERROR__=
 @SET __MVNW_PSMODULEP_SAVE=%PSModulePath%

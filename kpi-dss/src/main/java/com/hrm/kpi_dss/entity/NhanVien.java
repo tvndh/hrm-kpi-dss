@@ -75,4 +75,20 @@ public class NhanVien {
 
     @Column(name = "trang_thai_hoat_dong")
     private Boolean trangThaiHoatDong = true;
+
+    @Transient
+    public String getThamNienChiTiet() {
+        if (ngayVaoLam == null) {
+            return namTaiCongTy != null ? namTaiCongTy + " năm" : "Chưa cập nhật";
+        }
+        java.time.Period p = java.time.Period.between(ngayVaoLam, java.time.LocalDate.now());
+        int years = p.getYears();
+        int months = p.getMonths();
+        int days = p.getDays();
+        java.util.List<String> parts = new java.util.ArrayList<>();
+        parts.add(years + " năm");
+        parts.add(months + " tháng");
+        parts.add(days + " ngày");
+        return String.join(" ", parts);
+    }
 }

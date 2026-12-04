@@ -11,4 +11,5 @@ public interface NhanVienRepository extends JpaRepository<NhanVien, Integer> {
     // Tự động generate câu lệnh SQL tìm nhân viên theo tài khoản hoặc email
     Optional<NhanVien> findByTenDangNhap(String tenDangNhap);
     Optional<NhanVien> findByEmail(String email);
+    java.util.List<NhanVien> findByIdPhongBan(Integer idPhongBan);
 }

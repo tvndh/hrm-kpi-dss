@@ -1,0 +1,5 @@
+LiquidCrystal_I2C
+Keypad
+DHT sensor library
+Adafruit Unified Sensor
+ArduinoJson

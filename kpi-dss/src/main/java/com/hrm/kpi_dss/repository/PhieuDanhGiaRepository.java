@@ -11,6 +11,7 @@ import java.util.Optional;
 public interface PhieuDanhGiaRepository extends JpaRepository<PhieuDanhGia, Integer> {
     List<PhieuDanhGia> findByIdKyDanhGia(Integer idKyDanhGia);
     List<PhieuDanhGia> findByIdNhanVien(Integer idNhanVien);
+    List<PhieuDanhGia> findByIdNguoiDanhGia(Integer idNguoiDanhGia);
     Optional<PhieuDanhGia> findByIdKyDanhGiaAndIdNhanVien(Integer idKyDanhGia, Integer idNhanVien);
 }
 
